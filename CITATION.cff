@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the software release and the associated paper."
+title: "PV Storage-Duration Bound Calculator"
+type: software
+version: 1.0.0
+doi: 10.5281/zenodo.25235439
+date-released: 2026-12-16
+url: https://github.com/Nora-Deng/pv-storage-duration-calculator
+authors:
+  - family-names: Deng
+    given-names: Xiuyue
+preferred-citation:
+  type: article
+  title: "Storage Duration for Grid-Constrained Solar PV: A Semi-Analytical Bound and Transmission Cost Allocation"
+  authors:
+    - family-names: Deng
+      given-names: Xiuyue
+    - family-names: Poletti
+      given-names: Stephen
+    - family-names: Hazledine
+      given-names: Tim
+  year: 2026
+  doi: 10.2139/ssrn.7690340

@@ -1,0 +1,5 @@
+Copyright (c) 2026 Xiuyue Deng. All rights reserved.
+
+No license or permission is granted to use, reproduce, modify, adapt, redistribute, sublicense, or commercially exploit this software or any substantial part of it, except for rights that cannot be restricted under applicable law. The software is made publicly accessible for inspection and scholarly citation. Permission for any other use must be obtained in writing from the copyright holder.
+
+This notice does not limit any rights that cannot lawfully be excluded. The software is provided without warranty to the extent permitted by applicable law.
