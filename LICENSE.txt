@@ -1,5 +1,5 @@
 Copyright (c) 2026 Xiuyue Deng. All rights reserved.
 
-No license or permission is granted to use, reproduce, modify, adapt, redistribute, sublicense, or commercially exploit this software or any substantial part of it, except for rights that cannot be restricted under applicable law. The software is made publicly accessible for inspection and scholarly citation. Permission for any other use must be obtained in writing from the copyright holder.
+Use of the publicly hosted calculator for scenario analysis and scholarly citation is permitted. This limited permission applies to using the calculator through the hosted webpage only. No permission is granted to copy, reproduce, modify, adapt, redistribute, sublicense, or commercially exploit this software, its source code, or any substantial part of it. Running a downloaded, local, or separately hosted copy requires prior written permission from the copyright holder, except for rights that cannot be restricted under applicable law.
 
-This notice does not limit any rights that cannot lawfully be excluded. The software is provided without warranty to the extent permitted by applicable law.
+This software is provided without warranty to the extent permitted by applicable law.
